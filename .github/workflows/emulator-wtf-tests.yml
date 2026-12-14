@@ -70,7 +70,7 @@ jobs:
           test -f app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
 
       - name: Run tests on Emulator.wtf (Android 10 / API 29)
-        uses: emulator-wtf/actions/run-tests@v1.2.6
+        uses: emulator-wtf/actions/run-tests@v1.2.7
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           app: app/build/outputs/apk/debug/app-x86_64-debug.apk
@@ -82,7 +82,7 @@ jobs:
           outputs-dir: build/emulator-wtf-results
 
       - name: Run ARMv7 app tests on Android 11 (API 30 with ARM translation)
-        uses: emulator-wtf/actions/run-tests@v1.2.6
+        uses: emulator-wtf/actions/run-tests@v1.2.7
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           app: app/build/outputs/apk/debug/app-armeabi-v7a-debug.apk
